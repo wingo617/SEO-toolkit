@@ -68,7 +68,7 @@ const sections = [
       },
       {
         q: 'What do the colors and labels mean?',
-        a: '<strong style="color:#3b82f6">AUTO-DETECTED</strong> \u2014 These items were checked automatically by the scanner. The tool fetched the website and analyzed the HTML code.<br/><br/><strong style="color:#f59e0b">MANUAL REVIEW</strong> \u2014 These items require you to check them yourself. The scanner can\'t determine things like "is the Google Business Profile optimized" or "does the blog publish regularly" \u2014 only a human can verify that.<br/><br/><strong style="color:#ef4444">CRITICAL</strong> \u2014 Red badge means this item has a high impact on SEO rankings. Fix these first.<br/><br/><strong>The score ring</strong> on the right shows the overall percentage of items passing. Below 50% = red, 50\u201379% = amber, 80%+ = green.',
+        a: '<strong style="color:#13d678">AUTO-DETECTED</strong> \u2014 These items were checked automatically by the scanner. The tool fetched the website and analyzed the HTML code.<br/><br/><strong style="color:#f59e0b">MANUAL REVIEW</strong> \u2014 These items require you to check them yourself. The scanner can\'t determine things like "is the Google Business Profile optimized" or "does the blog publish regularly" \u2014 only a human can verify that.<br/><br/><strong style="color:#ef4444">CRITICAL</strong> \u2014 Red badge means this item has a high impact on SEO rankings. Fix these first.<br/><br/><strong>The score ring</strong> on the right shows the overall percentage of items passing. Below 50% = red, 50\u201379% = amber, 80%+ = green.',
       },
       {
         q: 'What do I do with the audit brief after copying it?',
@@ -179,7 +179,7 @@ export default function FAQPage() {
           Step-by-step guides for every tool. Click any question to see the answer.
         </p>
         <div style={{ marginTop: 12, display: 'flex', gap: 8 }}>
-          <button onClick={expandAll} style={{ padding: '6px 14px', background: 'rgba(59,130,246,0.1)', border: '1px solid rgba(59,130,246,0.2)', borderRadius: 6, fontSize: 12, fontWeight: 600, color: 'var(--accent-blue)', cursor: 'pointer' }}>Expand all</button>
+          <button onClick={expandAll} style={{ padding: '6px 14px', background: 'rgba(19,214,120,0.1)', border: '1px solid rgba(19,214,120,0.2)', borderRadius: 6, fontSize: 12, fontWeight: 600, color: 'var(--accent-blue)', cursor: 'pointer' }}>Expand all</button>
           <button onClick={collapseAll} style={{ padding: '6px 14px', background: 'transparent', border: '1px solid var(--border)', borderRadius: 6, fontSize: 12, fontWeight: 600, color: 'var(--text-muted)', cursor: 'pointer' }}>Collapse all</button>
         </div>
       </div>
@@ -197,7 +197,7 @@ export default function FAQPage() {
               background: 'rgba(255,255,255,0.04)', border: '1px solid var(--border)',
               color: 'var(--text-secondary)', textDecoration: 'none', transition: 'all 0.15s',
             }}
-            onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(59,130,246,0.4)'; e.currentTarget.style.color = 'var(--accent-blue)'; }}
+            onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(19,214,120,0.4)'; e.currentTarget.style.color = 'var(--accent-blue)'; }}
             onMouseLeave={e => { e.currentTarget.style.borderColor = 'var(--border)'; e.currentTarget.style.color = 'var(--text-secondary)'; }}
           >
             {s.icon} {s.title}
@@ -229,8 +229,8 @@ export default function FAQPage() {
 
       {/* Still need help */}
       <div className="fade-in" style={{
-        background: 'rgba(59,130,246,0.06)', borderRadius: 14,
-        border: '1px solid rgba(59,130,246,0.15)', padding: 24, textAlign: 'center',
+        background: 'rgba(19,214,120,0.06)', borderRadius: 14,
+        border: '1px solid rgba(19,214,120,0.15)', padding: 24, textAlign: 'center',
         marginTop: 12,
       }}>
         <p style={{ fontSize: 14, color: 'var(--text-secondary)', margin: 0, lineHeight: 1.6 }}>

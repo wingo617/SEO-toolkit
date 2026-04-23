@@ -275,8 +275,8 @@ export default function AuditPage() {
             style={{
               padding: '12px 28px', border: 'none', borderRadius: 10, fontSize: 14, fontWeight: 700,
               cursor: scanning ? 'wait' : 'pointer',
-              background: scanning ? 'var(--border)' : 'linear-gradient(135deg, #3b82f6, #1d4ed8)',
-              color: 'white', boxShadow: scanning ? 'none' : '0 4px 12px rgba(59,130,246,0.3)',
+              background: scanning ? 'var(--border)' : 'linear-gradient(135deg, #13d678, #0da854)',
+              color: 'white', boxShadow: scanning ? 'none' : '0 4px 12px rgba(19,214,120,0.3)',
               display: 'flex', alignItems: 'center', gap: 8,
             }}>
             {scanning ? (<><PulseLoader /> <span>Scanning site...</span></>) : (<><span style={{ fontSize: 16 }}>{'\u26a1'}</span><span>Auto-Scan Site</span></>)}
@@ -290,7 +290,7 @@ export default function AuditPage() {
           {scanError && <div style={{ padding: '8px 16px', background: 'rgba(239,68,68,0.08)', border: '1px solid rgba(239,68,68,0.2)', borderRadius: 8, fontSize: 13, color: 'var(--accent-red)' }}>{scanError}</div>}
         </div>
         {scanning && (
-          <div style={{ marginTop: 14, padding: 12, background: 'rgba(59,130,246,0.06)', borderRadius: 8, border: '1px solid rgba(59,130,246,0.15)' }}>
+          <div style={{ marginTop: 14, padding: 12, background: 'rgba(19,214,120,0.06)', borderRadius: 8, border: '1px solid rgba(19,214,120,0.15)' }}>
             <p style={{ fontSize: 12, color: 'var(--accent-blue)', margin: 0, lineHeight: 1.5 }}>
               Checking SSL, meta tags, headings, schema, sitemap, robots.txt, images, and running Google PageSpeed Insights. This can take 30&ndash;60 seconds...
             </p>
@@ -325,7 +325,7 @@ export default function AuditPage() {
                       <>
                         <div style={{ padding: '12px 0 6px', display: 'flex', alignItems: 'center', gap: 8 }}>
                           <span style={{ fontSize: 10, fontWeight: 700, color: 'var(--accent-blue)', letterSpacing: '0.08em' }}>AUTO-DETECTED</span>
-                          <div style={{ flex: 1, height: 1, background: 'rgba(59,130,246,0.15)' }} />
+                          <div style={{ flex: 1, height: 1, background: 'rgba(19,214,120,0.15)' }} />
                         </div>
                         {autoItems.map(item => {
                           const hasAutoNote = notes[item.id] && notes[item.id].startsWith('\ud83e\udd16');

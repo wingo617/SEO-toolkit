@@ -7,7 +7,7 @@ const tools = [
     description: 'Generate valid JSON-LD structured data for dental practice websites. Supports LocalBusiness, FAQ, Service, and Breadcrumb schema types.',
     href: '/schema',
     icon: '{ }',
-    gradient: 'linear-gradient(135deg, #1e40af, #3b82f6)',
+    gradient: 'linear-gradient(135deg, #0a8f4a, #13d678)',
     tag: 'Structured Data',
   },
   {
@@ -40,11 +40,11 @@ export default function Home() {
   return (
     <div style={{ position: 'relative', zIndex: 1, minHeight: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', padding: '40px 24px' }}>
       {/* Glow effect */}
-      <div style={{ position: 'fixed', top: '-20%', left: '50%', transform: 'translateX(-50%)', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(59,130,246,0.08) 0%, transparent 70%)', pointerEvents: 'none', zIndex: 0 }} />
+      <div style={{ position: 'fixed', top: '-20%', left: '50%', transform: 'translateX(-50%)', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(19,214,120,0.08) 0%, transparent 70%)', pointerEvents: 'none', zIndex: 0 }} />
 
       <div className="fade-in" style={{ textAlign: 'center', marginBottom: 48, position: 'relative', zIndex: 1 }}>
-        <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, padding: '6px 16px', background: 'rgba(59,130,246,0.1)', border: '1px solid rgba(59,130,246,0.2)', borderRadius: 20, marginBottom: 20, fontSize: 12, fontWeight: 600, color: 'var(--accent-blue)', letterSpacing: '0.08em' }}>
-          CONCEPCION.WORK
+        <div style={{ marginBottom: 20 }}>
+          <img src="/logo.png" alt="Concepcion.Work" style={{ width: 'auto' }} />
         </div>
         <h1 style={{ fontSize: 'clamp(32px, 5vw, 52px)', fontWeight: 700, color: 'var(--text-primary)', lineHeight: 1.1, marginBottom: 16 }}>
           SEO Toolkit
@@ -69,7 +69,7 @@ export default function Home() {
                 height: '100%',
               }}
               onMouseEnter={e => {
-                e.currentTarget.style.borderColor = 'rgba(59,130,246,0.4)';
+                e.currentTarget.style.borderColor = 'rgba(19,214,120,0.4)';
                 e.currentTarget.style.transform = 'translateY(-4px)';
                 e.currentTarget.style.boxShadow = '0 12px 40px rgba(0,0,0,0.3)';
               }}

@@ -223,7 +223,7 @@ function SubsectionItem({ sub, isOpen, onClick }) {
       }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 10, flex: 1 }}>
           <span style={{ fontSize: 15, fontWeight: 600, lineHeight: 1.5 }}>{sub.title}</span>
-          {sub.time && <span style={{ fontSize: 11, color: 'var(--accent-blue)', background: 'rgba(59,130,246,0.1)', padding: '2px 8px', borderRadius: 4, fontWeight: 600, whiteSpace: 'nowrap' }}>{sub.time}</span>}
+          {sub.time && <span style={{ fontSize: 11, color: 'var(--accent-blue)', background: 'rgba(19,214,120,0.1)', padding: '2px 8px', borderRadius: 4, fontWeight: 600, whiteSpace: 'nowrap' }}>{sub.time}</span>}
         </div>
         <span style={{
           fontSize: 18, color: 'var(--text-muted)', flexShrink: 0,
@@ -236,7 +236,7 @@ function SubsectionItem({ sub, isOpen, onClick }) {
           {hasPrompt && (
             <div style={{ marginBottom: 10, display: 'flex', justifyContent: 'flex-end' }}>
               <button onClick={copyPrompt} style={{
-                padding: '4px 12px', background: 'rgba(59,130,246,0.1)', border: '1px solid rgba(59,130,246,0.2)',
+                padding: '4px 12px', background: 'rgba(19,214,120,0.1)', border: '1px solid rgba(19,214,120,0.2)',
                 borderRadius: 6, fontSize: 11, fontWeight: 600, color: 'var(--accent-blue)', cursor: 'pointer',
               }}>Copy prompt</button>
             </div>
@@ -282,7 +282,7 @@ export default function SOPPage() {
           width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 13px;
         }
         .sop-table th {
-          background: rgba(59,130,246,0.12); color: var(--accent-blue); font-weight: 700;
+          background: rgba(19,214,120,0.12); color: var(--accent-blue); font-weight: 700;
           padding: 10px 12px; text-align: left; border-bottom: 2px solid var(--border);
         }
         .sop-table td {
@@ -322,7 +322,7 @@ export default function SOPPage() {
           Standard operating procedures for content workflow, schema generation, SEO audits, and a copy-paste prompt library.
         </p>
         <div style={{ marginTop: 12, display: 'flex', gap: 8 }}>
-          <button onClick={expandAll} style={{ padding: '6px 14px', background: 'rgba(59,130,246,0.1)', border: '1px solid rgba(59,130,246,0.2)', borderRadius: 6, fontSize: 12, fontWeight: 600, color: 'var(--accent-blue)', cursor: 'pointer' }}>Expand all</button>
+          <button onClick={expandAll} style={{ padding: '6px 14px', background: 'rgba(19,214,120,0.1)', border: '1px solid rgba(19,214,120,0.2)', borderRadius: 6, fontSize: 12, fontWeight: 600, color: 'var(--accent-blue)', cursor: 'pointer' }}>Expand all</button>
           <button onClick={collapseAll} style={{ padding: '6px 14px', background: 'transparent', border: '1px solid var(--border)', borderRadius: 6, fontSize: 12, fontWeight: 600, color: 'var(--text-muted)', cursor: 'pointer' }}>Collapse all</button>
         </div>
       </div>
@@ -340,7 +340,7 @@ export default function SOPPage() {
               background: 'rgba(255,255,255,0.04)', border: '1px solid var(--border)',
               color: 'var(--text-secondary)', textDecoration: 'none', transition: 'all 0.15s',
             }}
-            onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(59,130,246,0.4)'; e.currentTarget.style.color = 'var(--accent-blue)'; }}
+            onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(19,214,120,0.4)'; e.currentTarget.style.color = 'var(--accent-blue)'; }}
             onMouseLeave={e => { e.currentTarget.style.borderColor = 'var(--border)'; e.currentTarget.style.color = 'var(--text-secondary)'; }}
           >
             {s.icon} {s.title}

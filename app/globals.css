@@ -4,17 +4,17 @@
   --bg-card-hover: #1a2332;
   --bg-input: #0d1219;
   --border: #1e2d3d;
-  --border-focus: #3b82f6;
+  --border-focus: #13d678;
   --text-primary: #e2e8f0;
   --text-secondary: #94a3b8;
   --text-muted: #64748b;
-  --accent-blue: #3b82f6;
+  --accent-blue: #13d678;
   --accent-indigo: #6366f1;
   --accent-purple: #8b5cf6;
   --accent-emerald: #10b981;
   --accent-amber: #f59e0b;
   --accent-red: #ef4444;
-  --font-body: 'DM Sans', -apple-system, sans-serif;
+  --font-body: 'Poppins', -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
 }
 

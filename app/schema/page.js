@@ -145,7 +145,7 @@ function LocalBusinessForm({ data, setData }) {
                 padding: '6px 14px', borderRadius: 20, border: '1.5px solid',
                 fontSize: 12, cursor: 'pointer', fontWeight: 500, transition: 'all 0.15s',
                 borderColor: (data.services || []).includes(s) ? 'var(--accent-blue)' : 'var(--border)',
-                background: (data.services || []).includes(s) ? 'rgba(59,130,246,0.15)' : 'transparent',
+                background: (data.services || []).includes(s) ? 'rgba(19,214,120,0.15)' : 'transparent',
                 color: (data.services || []).includes(s) ? 'var(--accent-blue)' : 'var(--text-muted)',
               }}>
               {s}
@@ -249,7 +249,7 @@ export default function SchemaPage() {
       {/* Header */}
       <div className="fade-in" style={{ marginBottom: 28 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 6 }}>
-          <div style={{ width: 40, height: 40, background: 'linear-gradient(135deg, #1e40af, #3b82f6)', borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 700, fontSize: 16, fontFamily: 'var(--font-mono)' }}>{'{ }'}</div>
+          <div style={{ width: 40, height: 40, background: 'linear-gradient(135deg, #0a8f4a, #13d678)', borderRadius: 10, display: 'flex', alignItems: 'center', justifyContent: 'center', color: 'white', fontWeight: 700, fontSize: 16, fontFamily: 'var(--font-mono)' }}>{'{ }'}</div>
           <h1 style={{ fontSize: 26, fontWeight: 700 }}>Schema Markup Generator</h1>
         </div>
         <p style={{ fontSize: 14, color: 'var(--text-secondary)' }}>Generate valid JSON-LD structured data for your dental client sites</p>
